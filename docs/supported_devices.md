@@ -498,6 +498,7 @@
 | X50 Ultra Complete                                       | dreame.vacuum.r9446a |
 | X50 Ultra Complete                                       | dreame.vacuum.r9446c |
 | X50 Ultra Complete                                       | dreame.vacuum.r9446h |
+| X50 Ultra Complete                                       | dreame.vacuum.r9446j |
 | X50 Ultra Complete                                       | dreame.vacuum.r9446k |
 | X50 Ultra Complete                                       | dreame.vacuum.r2538z |
 | X50 Ultra Complete                                       | dreame.vacuum.r5048h |
